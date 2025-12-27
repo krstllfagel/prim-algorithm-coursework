@@ -1,0 +1,3 @@
+C:/Users/Fagel/source/repos/kursach/kursach/build/CMakeFiles/prim_algorithm.dir
+C:/Users/Fagel/source/repos/kursach/kursach/build/CMakeFiles/edit_cache.dir
+C:/Users/Fagel/source/repos/kursach/kursach/build/CMakeFiles/rebuild_cache.dir
